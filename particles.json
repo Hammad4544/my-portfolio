@@ -1,0 +1,11 @@
+{
+  "particles": {
+    "number": { "value": 100 },
+    "color": { "value": "#00ffcc" },
+    "shape": { "type": "circle" },
+    "opacity": { "value": 0.5 },
+    "size": { "value": 3 },
+    "line_linked": { "enable": true, "distance": 150, "color": "#00ffcc", "opacity": 0.4, "width": 1 },
+    "move": { "enable": true, "speed": 2 }
+  }
+}
